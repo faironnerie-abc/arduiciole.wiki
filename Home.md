@@ -4,4 +4,4 @@ We try to create some electronic devices, with the ability to flash with an high
 
 Each of our arduiciole is tied up to an hellium balloon. We will try to produce between 10 and 30 of them, for a national science event called "Fête de la science". This show will take place in the university library of Le Havre (76, France).
 
-![](https://raw.githubusercontent.com/faironnerie-abc/arduiciole-box/master/screenshot.jpg)
+![](https://raw.githubusercontent.com/faironnerie-abc/arduiciole/blob/master/assets/affiche.jpg)
